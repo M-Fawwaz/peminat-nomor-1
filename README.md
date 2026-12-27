@@ -4,7 +4,16 @@ Satu halaman web buat nge-express satu hal aja: **gw peminat nomor 1 Aprill**. B
 
 Folder ini adalah **versi terbaru (v2)**. Versi lama yang romantis tetap disimpan sebagai arsip di `..\from-onedrive\untuk-aprill` dan tidak diubah.
 
-## Cara Membuka
+## Link Live
+
+**https://m-fawwaz.github.io/peminat-nomor-1/**
+
+- Sudah di-deploy gratis lewat **GitHub Pages** dari repo publik [M-Fawwaz/peminat-nomor-1](https://github.com/M-Fawwaz/peminat-nomor-1).
+- QR code siap kirim ada di `..\share\qr-peminat-nomor-1.png` (plus contoh template chat di `..\share\link.txt`).
+- Halaman memasang `noindex, nofollow` + `robots.txt` supaya tidak muncul di mesin pencari.
+- **Update isi:** edit file di folder ini, lalu `git add -A`, `git commit -m "update"`, `git push`. GitHub Pages akan build ulang otomatis dalam 1–2 menit.
+
+## Cara Membuka Lokal
 
 1. **Langsung** — klik dua kali `index.html` (semua font lokal, bisa dibuka offline).
 2. **Server lokal** (opsional):
