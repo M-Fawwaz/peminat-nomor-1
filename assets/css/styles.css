@@ -1102,7 +1102,7 @@ em {
 }
 
 /* ==========================================================================
-   KENAPA NOMOR 1? ? SATU STATEMENT
+   KENAPA NOMOR 1? — SATU STATEMENT
    ========================================================================== */
 .statement {
   padding: 104px 0 112px;
@@ -1112,8 +1112,8 @@ em {
   position: relative;
   display: flex;
   align-items: center;
-  gap: 26px;
-  padding: 32px 36px;
+  gap: 20px;
+  padding: 28px 32px;
   border: 2.5px solid var(--ink);
   border-radius: 24px;
   background: var(--ink);
@@ -1125,30 +1125,30 @@ em {
   flex: none;
   flex-direction: column;
   align-items: flex-start;
-  gap: 8px;
-  padding-right: 26px;
+  gap: 7px;
+  padding-right: 20px;
   border-right: 1.5px dashed rgba(245, 239, 226, 0.3);
 }
 .statement-tag {
   display: inline-grid;
   place-items: center;
-  height: 29px;
-  padding: 0 12px;
+  height: 28px;
+  padding: 0 11px;
   border: 2px solid var(--paper);
   border-radius: 999px;
   color: var(--paper);
   font-family: var(--font-display);
-  font-size: 11px;
+  font-size: 10.5px;
   font-weight: 700;
   letter-spacing: 0.06em;
   line-height: 1;
   text-transform: uppercase;
 }
 .statement-sub {
-  color: rgba(245, 239, 226, 0.58);
-  font-size: 9px;
+  color: rgba(245, 239, 226, 0.62);
+  font-size: 8px;
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.06em;
   line-height: 1.3;
   text-transform: uppercase;
   white-space: nowrap;
@@ -1157,7 +1157,7 @@ em {
   flex: 1;
   color: var(--paper);
   font-family: var(--font-display);
-  font-size: clamp(1.65rem, 2.75vw, 2.6rem);
+  font-size: clamp(1.65rem, 2.55vw, 2.3rem);
   font-weight: 700;
   letter-spacing: -0.045em;
   line-height: 1.05;
@@ -1173,19 +1173,19 @@ em {
   display: flex;
   flex: none;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
 }
 .statement-star {
   color: var(--red);
   font-family: var(--font-display);
-  font-size: 46px;
+  font-size: 36px;
   font-weight: 800;
   line-height: 0.55;
 }
 .statement-hand {
   color: var(--yellow);
   font-family: var(--font-hand);
-  font-size: 26px;
+  font-size: 23px;
   font-weight: 700;
   line-height: 0.95;
   white-space: nowrap;
@@ -2275,7 +2275,7 @@ em {
   font-weight: 500;
   line-height: 1.7;
 }
-.accept-box {
+.stamp-box {
   position: relative;
   display: flex;
   align-items: center;
@@ -2292,13 +2292,13 @@ em {
   text-align: left;
   transition: background 0.3s ease;
 }
-.accept-box.is-accepted {
+.stamp-box.is-stamped {
   background: #fff7e3;
 }
-.accept-copy {
+.stamp-copy {
   min-width: 0;
 }
-.accept-kicker {
+.stamp-kicker {
   display: block;
   margin-bottom: 7px;
   color: var(--red-deep);
@@ -2308,7 +2308,7 @@ em {
   line-height: 1.4;
   text-transform: uppercase;
 }
-.accept-title {
+.stamp-title {
   margin-bottom: 8px;
   color: var(--ink);
   font-family: var(--font-display);
@@ -2317,32 +2317,32 @@ em {
   letter-spacing: -0.035em;
   line-height: 1.04;
 }
-.accept-title em {
+.stamp-title em {
   color: var(--red-deep);
   font-size: 1.12em;
   line-height: 0.9;
 }
-.accept-sub {
+.stamp-sub {
   max-width: 540px;
   color: var(--ink-soft);
   font-size: 13px;
   line-height: 1.62;
 }
-.accept-actions {
+.stamp-actions {
   display: flex;
   flex: none;
   flex-direction: column;
   align-items: stretch;
   gap: 8px;
 }
-.accept-actions .btn {
+.stamp-actions .btn {
   min-height: 48px;
   padding: 0 20px;
   font-size: 12.5px;
   white-space: nowrap;
 }
-.accept-btn.is-accepted,
-.accept-btn:disabled {
+.stamp-btn.is-stamped,
+.stamp-btn:disabled {
   border-color: var(--ink);
   background: var(--blue);
   box-shadow: 3px 3px 0 var(--ink);
@@ -2351,7 +2351,7 @@ em {
   cursor: default;
   transform: none;
 }
-.accept-stamp {
+.stamp-seal {
   position: absolute;
   top: -36px;
   right: -12px;
@@ -2371,7 +2371,7 @@ em {
   transition: transform 0.45s cubic-bezier(0.2, 1.4, 0.4, 1), opacity 0.25s ease;
   pointer-events: none;
 }
-.accept-stamp::before {
+.stamp-seal::before {
   content: "";
   position: absolute;
   inset: 4px;
@@ -2379,18 +2379,18 @@ em {
   border-radius: 7px;
   pointer-events: none;
 }
-.accept-box.is-accepted .accept-stamp {
+.stamp-box.is-stamped .stamp-seal {
   opacity: 1;
   transform: rotate(-9deg) scale(1);
 }
-.accept-stamp-top {
+.stamp-seal-top {
   font-family: var(--font-display);
   font-size: 30px;
   font-weight: 800;
   letter-spacing: 0.02em;
   line-height: 1;
 }
-.accept-stamp-bottom {
+.stamp-seal-bottom {
   font-size: 8px;
   font-weight: 800;
   letter-spacing: 0.14em;
@@ -2531,6 +2531,30 @@ em {
   }
 }
 
+@media (max-width: 1060px) {
+  .statement-card {
+    flex-wrap: wrap;
+    gap: 16px 22px;
+    padding: 30px;
+  }
+  .statement-left {
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+    padding: 0 0 14px;
+    border-right: 0;
+    border-bottom: 1.5px dashed rgba(245, 239, 226, 0.3);
+  }
+  .statement-text {
+    flex: 1 1 100%;
+    font-size: clamp(1.65rem, 5.2vw, 2.6rem);
+  }
+  .statement-right {
+    margin-left: auto;
+  }
+}
+
 @media (max-width: 980px) {
   .hero {
     min-height: 0;
@@ -2568,27 +2592,6 @@ em {
   }
   .statement {
     padding: 88px 0 96px;
-  }
-  .statement-card {
-    flex-wrap: wrap;
-    gap: 16px 22px;
-    padding: 30px;
-  }
-  .statement-left {
-    flex-direction: row;
-    align-items: center;
-    width: 100%;
-    gap: 10px;
-    padding: 0 0 14px;
-    border-right: 0;
-    border-bottom: 1.5px dashed rgba(245, 239, 226, 0.3);
-  }
-  .statement-text {
-    flex: 1 1 100%;
-    font-size: clamp(1.65rem, 5.4vw, 2.6rem);
-  }
-  .statement-right {
-    margin-left: auto;
   }
 }
 
@@ -2695,27 +2698,27 @@ em {
   .section-head {
     margin-bottom: 40px;
   }
-  .accept-box {
+  .stamp-box {
     flex-direction: column;
     align-items: stretch;
     gap: 18px;
     text-align: left;
   }
-  .accept-actions {
+  .stamp-actions {
     flex-direction: row;
     flex-wrap: wrap;
     align-items: center;
     gap: 10px;
   }
-  .accept-stamp {
+  .stamp-seal {
     top: -30px;
     right: 6px;
     padding: 8px 14px 7px;
   }
-  .accept-stamp-top {
+  .stamp-seal-top {
     font-size: 24px;
   }
-  .accept-stamp-bottom {
+  .stamp-seal-bottom {
     font-size: 7px;
   }
 }
@@ -3092,27 +3095,27 @@ em {
     font-size: 14px;
     line-height: 1.66;
   }
-  .accept-box {
+  .stamp-box {
     margin-top: 32px;
     padding: 22px 20px;
     border-radius: 20px;
     box-shadow: 7px 7px 0 var(--ink);
   }
-  .accept-title {
+  .stamp-title {
     font-size: 1.42rem;
   }
-  .accept-sub {
+  .stamp-sub {
     font-size: 12.5px;
   }
-  .accept-actions {
+  .stamp-actions {
     gap: 8px;
   }
-  .accept-actions .btn {
+  .stamp-actions .btn {
     min-height: 46px;
     padding: 0 17px;
     font-size: 12px;
   }
-  .accept-stamp {
+  .stamp-seal {
     top: -26px;
     right: 4px;
   }
@@ -3182,19 +3185,19 @@ em {
   .statement-hand {
     font-size: 22px;
   }
-  .accept-actions {
+  .stamp-actions {
     flex-direction: column;
     align-items: stretch;
   }
-  .accept-actions .btn {
+  .stamp-actions .btn {
     width: 100%;
   }
-  .accept-stamp {
+  .stamp-seal {
     top: -24px;
     right: 2px;
     padding: 7px 12px 6px;
   }
-  .accept-stamp-top {
+  .stamp-seal-top {
     font-size: 21px;
   }
 }
@@ -3281,7 +3284,7 @@ em {
   .letter-body {
     font-size: 14px;
   }
-  .accept-box {
+  .stamp-box {
     padding: 20px 16px;
   }
 }

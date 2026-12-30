@@ -1,6 +1,6 @@
 # Peminat Nomor 1 Aprill — versi santai
 
-Satu halaman web buat nge-express satu hal aja: **gw peminat nomor 1 Aprill**. Bahasanya santai pakai **gw–lu**, gak puitis-puitisan, dan gak kaku. Visualnya playful editorial: tipografi gede, warna berani (krem, merah, kuning, biru), kartu bergaya stiker, tanpa drama kelopak bunga atau surat bernuansa pernikahan.
+Satu halaman web buat nge-express satu hal aja: **gw peminat & supporter nomor 1 Aprill**. Bahasanya santai pakai **gw–lu**, gak puitis-puitisan, gak kaku, dan **bukan** ajakan pacaran atau ungkapan perasaan yang frontal—ini murni halaman fan/supporter nomor 1.
 
 Folder ini adalah **versi terbaru (v2)**. Versi lama yang romantis tetap disimpan sebagai arsip di `..\from-onedrive\untuk-aprill` dan tidak diubah.
 
@@ -32,17 +32,17 @@ Untuk membagikannya, unggah seluruh folder `untuk-aprill` ke hosting statis sepe
 | Bagian | Isi |
 | --- | --- |
 | **Hero** | Judul besar **PEMINAT NOMOR 1 APRILL.**, kartu peminat dengan tulisan *Orangnya Ituu Aprill*, badge No. 1, dan catatan tangan *serius, bukan becanda.* |
-| **Marquee** | Pita merah jalan: *Peminat Nomor 1 Aprill ★ orangnya ittu Aprill ★ Nggak ada niat pindah* |
-| **Kenapa nomor 1?** | Cuma satu kartu statement: **"Gak ada alasan rumit. Gw suka aja sama lu."** dengan tulisan tangan *udah, gitu aja.* |
-| **Pesan** | Amplop kuning interaktif. Dibuka, keluar surat pendek yang jujur dan santai (bukan surat cinta berlebihan). |
-| **Kartu anggota** | Kartu biru-kuning yang bisa dibalik. Depan: identitas peminat & yang dipeminati. Belakang: "hak & kewajiban" pemegang kartu. |
-| **Penutup** | "Udah, itu aja." + tombol **Terima, deh**. Kalau diklik, muncul stempel **DITERIMA** dan ledakan konfeti bintang. |
+| **Marquee** | Pita merah jalan: *Peminat Nomor 1 Aprill ★ orangnya ittu Aprill ★ Supporter setia ★ No. 001, asli* |
+| **Kenapa nomor 1?** | Cuma satu kartu statement: **"Gak ada alasan rumit. Gw peminat nomor 1 lu."** dengan tulisan tangan *supporter setia, selamanya.* |
+| **Pesan** | Amplop kuning interaktif. Dibuka, keluar catatan singkat dari supporter nomor 1: pengen dukung, gak minta jawaban, gak ada maksud lain. |
+| **Kartu anggota** | Kartu biru-kuning yang bisa dibalik. Depan: identitas yang dipeminati & pemegang kartu. Belakang: **tugas & kewajiban peminat nomor 1**—dukung, dengerin, kasih ruang, gak maksa. |
+| **Penutup** | "Udah, itu aja." + kotak **pengumuman sepihak: keputusan gw tetap nomor 1** (nggak perlu dijawab). Tombol **Cap resmi** memunculkan stempel **RESMI** dan konfeti bintang. |
 
 ## Interaksi
 
-- **Amplop**: klik *Buka amplopnya* untuk membuka surat; tombol *Lipat lagi* atau `Esc` untuk menutup. Saat terbuka, fokus dipindahkan ke judul surat; saat tertutup, tombol amplop kembali fokus.
+- **Amplop**: klik *Buka amplopnya* untuk membuka catatan; tombol *Lipat lagi* atau `Esc` untuk menutup. Saat terbuka, fokus dipindahkan ke judul catatan; saat tertutup, tombol amplop kembali fokus.
 - **Kartu anggota**: klik kartu atau tombol *Balik kartunya* (bisa pakai keyboard `Enter`/`Spasi`). Bagian depan/belakang diatur lewat `aria-hidden` dan tombol toggle memakai `aria-pressed`.
-- **Tombol Terima, deh**: menampilkan stempel, konfeti, dan mengubah status lewat `aria-live`. Tombol memakai `aria-disabled` setelah diterima.
+- **Tombol Cap resmi**: cuma formalitas buat Seru-seruan—menampilkan stempel **RESMI**, konfeti, dan mengganti status lewat `aria-live`. Nggak ada permintaan jawaban atau keputusan dari pengunjung. Tombol memakai `aria-disabled` setelah dicap.
 - **Navigasi**: link aktif mengikuti posisi scroll; header berubah gelap saat melewati bagian *Pesan*.
 - **Reduced motion**: animasi, konfeti, dan transisi dimatikan otomatis bila pengguna memilih `prefers-reduced-motion`.
 - Semua fitur utama bisa diakses lewat keyboard dan sudah dicek dengan `axe-core` (0 pelanggaran) serta `html-validate`.
@@ -52,7 +52,9 @@ Untuk membagikannya, unggah seluruh folder `untuk-aprill` ke hosting statis sepe
 ```text
 untuk-aprill/
 ├── index.html
+├── robots.txt
 ├── README.md
+├── .nojekyll
 └── assets/
     ├── css/
     │   └── styles.css
@@ -67,13 +69,13 @@ untuk-aprill/
 
 ## Cara Mengubah Isi
 
-- **Teks** ada di `index.html`. Semua panggilan untuk Aprill memakai **"lu"**, dan yang bicara memakai **"gw"**. Kalau mau ganti gaya bahasanya, cukup cari kata `lu` / `gw`.
+- **Teks** ada di `index.html`. Semua panggilan untuk Aprill memakai **"lu"**, dan yang bicara memakai **"gw"**.
 - **Warna & gaya** diatur lewat CSS variables di bagian atas `assets/css/styles.css`: `--paper`, `--ink`, `--red`, `--yellow`, `--blue`, `--pink`.
 - **Font**: Bricolage Grotesque (judul), Instrument Serif italic (aksen), Caveat (tulisan tangan), Plus Jakarta Sans (body). Semuanya file lokal di `assets/fonts`.
-- **Surat** ada di `index.html` pada bagian `<!-- ===== PESAN / LETTER ===== -->`.
 - **Statement card** ada di `index.html` pada bagian `<!-- ===== KENAPA NOMOR 1? ===== -->`.
+- **Catatan** ada di `index.html` pada bagian `<!-- ===== PESAN / LETTER ===== -->`.
 - **Konfeti & interaksi** ada di `assets/js/main.js`.
 
 ---
 
-Dibuat pakai niat, bukan template. **Peminat Nomor 1 Aprill · Orangnya Ituu Aprill.**
+Dibuat pakai niat, bukan template. **Peminat Nomor 1 Aprill · Supporter setia, selamanya.**

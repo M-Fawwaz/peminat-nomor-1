@@ -16,7 +16,7 @@
   const header = $("#siteHeader");
   const scrollProgress = $("#scrollProgress");
   const navLinks = $$(".nav-link");
-  const sectionIds = ["alasan", "pesan", "kartu", "terima"];
+  const sectionIds = ["alasan", "pesan", "kartu", "penutup"];
   const navSections = sectionIds.map((id) => document.getElementById(id)).filter(Boolean);
   const darkSections = [$("#pesan")].filter(Boolean);
 
@@ -241,16 +241,17 @@
   if (flipTicketBtn) flipTicketBtn.addEventListener("click", toggleTicket);
 
   /* ------------------------------------------------------------------------
-     Accept the title + star confetti
+     Cap pengumuman + star confetti
+     (interaksi buat seru-seruan, bukan minta jawaban atau keputusan apa pun)
      ------------------------------------------------------------------------ */
-  const acceptBox = $("#acceptBox");
-  const acceptBtn = $("#acceptBtn");
-  const acceptBtnLabel = acceptBtn ? $(".accept-btn-label", acceptBtn) : null;
-  const acceptBtnIcon = acceptBtn ? $(".accept-btn-icon", acceptBtn) : null;
-  const acceptStatus = $("#acceptStatus");
-  const acceptStamp = $("#acceptStamp");
+  const stampBox = $("#stampBox");
+  const stampBtn = $("#stampBtn");
+  const stampBtnLabel = stampBtn ? $(".stamp-btn-label", stampBtn) : null;
+  const stampBtnIcon = stampBtn ? $(".stamp-btn-icon", stampBtn) : null;
+  const stampStatus = $("#stampStatus");
+  const stampSeal = $("#stampSeal");
 
-  let accepted = false;
+  let stamped = false;
   const confettiColors = ["#1e1b18", "#fffdf8", "#f5c95b", "#2947d6", "#fffdf8", "#14110f"];
   const confettiShapes = ["★", "✦", "★", "●", "✦", "★"];
 
@@ -295,27 +296,27 @@
     document.body.appendChild(fragment);
   }
 
-  if (acceptBtn) {
-    acceptBtn.addEventListener("click", () => {
-      if (accepted) return;
-      accepted = true;
+  if (stampBtn) {
+    stampBtn.addEventListener("click", () => {
+      if (stamped) return;
+      stamped = true;
 
-      if (acceptBox) acceptBox.classList.add("is-accepted");
-      acceptBtn.classList.add("is-accepted");
-      acceptBtn.setAttribute("aria-disabled", "true");
+      if (stampBox) stampBox.classList.add("is-stamped");
+      stampBtn.classList.add("is-stamped");
+      stampBtn.setAttribute("aria-disabled", "true");
 
-      if (acceptBtnLabel) acceptBtnLabel.textContent = "Diterima";
-      if (acceptBtnIcon) acceptBtnIcon.textContent = "✓";
+      if (stampBtnLabel) stampBtnLabel.textContent = "Tercap";
+      if (stampBtnIcon) stampBtnIcon.textContent = "✓";
 
-      if (acceptStatus) {
-        acceptStatus.textContent =
-          "Sip, resmi! Mulai sekarang gw sah jadi peminat nomor 1 lu. Makasih udah nerima, Aprill.";
+      if (stampStatus) {
+        stampStatus.textContent =
+          "Udah dicap. Peminat nomor 1 Aprill, aktif selamanya. Nggak perlu dijawab—ini udah final.";
       }
 
-      const stampRect = acceptStamp ? acceptStamp.getBoundingClientRect() : acceptBox.getBoundingClientRect();
-      const boxRect = acceptBox ? acceptBox.getBoundingClientRect() : acceptBtn.getBoundingClientRect();
-      const originX = acceptStamp ? stampRect.left + stampRect.width / 2 : boxRect.left + boxRect.width / 2;
-      const originY = acceptStamp ? stampRect.top + stampRect.height / 2 : boxRect.top + 20;
+      const sealRect = stampSeal ? stampSeal.getBoundingClientRect() : stampBox.getBoundingClientRect();
+      const boxRect = stampBox ? stampBox.getBoundingClientRect() : stampBtn.getBoundingClientRect();
+      const originX = stampSeal ? sealRect.left + sealRect.width / 2 : boxRect.left + boxRect.width / 2;
+      const originY = stampSeal ? sealRect.top + sealRect.height / 2 : boxRect.top + 20;
       spawnConfetti(originX, originY);
     });
   }
