@@ -1,6 +1,6 @@
 # Peminat Nomor 1 Aprill — versi santai
 
-Satu halaman web buat nge-express satu hal aja: **gw peminat & supporter nomor 1 Aprill**. Bahasanya santai pakai **gw–lu**, gak puitis-puitisan, gak kaku, dan **bukan** ajakan pacaran atau ungkapan perasaan yang frontal—ini murni halaman fan/supporter nomor 1.
+Satu halaman web buat nge-express satu hal aja: **gue peminat & supporter nomor 1 Aprill**. Bahasanya santai pakai **gue–lu**, gak puitis-puitisan, gak kaku, dan **bukan** ajakan pacaran atau ungkapan perasaan yang frontal—ini murni halaman fan/supporter nomor 1.
 
 Folder ini adalah **versi terbaru (v2)**. Versi lama yang romantis tetap disimpan sebagai arsip di `..\from-onedrive\untuk-aprill` dan tidak diubah.
 
@@ -33,10 +33,10 @@ Untuk membagikannya, unggah seluruh folder `untuk-aprill` ke hosting statis sepe
 | --- | --- |
 | **Hero** | Judul besar **PEMINAT NOMOR 1 APRILL.**, kartu peminat dengan tulisan *Orangnya Ituu Aprill*, badge No. 1, dan catatan tangan *serius, bukan becanda.* |
 | **Marquee** | Pita merah jalan: *Peminat Nomor 1 Aprill ★ orangnya ittu Aprill ★ Supporter setia ★ No. 001, asli* |
-| **Kenapa nomor 1?** | Cuma satu kartu statement: **"Gak ada alasan rumit. Gw peminat nomor 1 lu."** dengan tulisan tangan *supporter setia, selamanya.* |
+| **Kenapa nomor 1?** | Cuma satu kartu statement: **"Gak ada alasan rumit. Gue peminat nomor 1 lu."** dengan tulisan tangan *supporter setia, selamanya.* |
 | **Pesan** | Amplop kuning interaktif. Dibuka, keluar catatan singkat dari supporter nomor 1: pengen dukung, gak minta jawaban, gak ada maksud lain. |
 | **Kartu anggota** | Kartu biru-kuning yang bisa dibalik. Depan: identitas yang dipeminati & pemegang kartu. Belakang: **tugas & kewajiban peminat nomor 1**—dukung, dengerin, kasih ruang, gak maksa. |
-| **Penutup** | "Udah, itu aja." + kotak **pengumuman sepihak: keputusan gw tetap nomor 1** (nggak perlu dijawab). Tombol **Cap resmi** memunculkan stempel **RESMI** dan konfeti bintang. |
+| **Penutup** | "Udah, itu aja." + kotak **pengumuman sepihak: keputusan gue tetap nomor 1** (nggak perlu dijawab). Tombol **Cap resmi** memunculkan stempel **RESMI** dan konfeti bintang. |
 
 ## Interaksi
 
@@ -69,7 +69,7 @@ untuk-aprill/
 
 ## Cara Mengubah Isi
 
-- **Teks** ada di `index.html`. Semua panggilan untuk Aprill memakai **"lu"**, dan yang bicara memakai **"gw"**.
+- **Teks** ada di `index.html`. Semua panggilan untuk Aprill memakai **"lu"**, dan yang bicara memakai **"gue"**.
 - **Warna & gaya** diatur lewat CSS variables di bagian atas `assets/css/styles.css`: `--paper`, `--ink`, `--red`, `--yellow`, `--blue`, `--pink`.
 - **Font**: Bricolage Grotesque (judul), Instrument Serif italic (aksen), Caveat (tulisan tangan), Plus Jakarta Sans (body). Semuanya file lokal di `assets/fonts`.
 - **Statement card** ada di `index.html` pada bagian `<!-- ===== KENAPA NOMOR 1? ===== -->`.
